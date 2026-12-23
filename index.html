@@ -76,9 +76,39 @@
       -moz-appearance: textfield;
     }
   </style>
+
+  <!-- ===== 무료 계산기 모음 공용 스타일 (상단바 · 광고 슬롯 · 업그레이드 안내) ===== -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='700' text-anchor='middle' fill='%23fff'%3E%E2%82%A9%3C/text%3E%3C/svg%3E" />
+  <style>
+    .hub-topbar{background:#0f172a;color:#e2e8f0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.3}
+    .hub-topbar-in{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .hub-home{color:#ffffff;text-decoration:none;font-size:13.5px;font-weight:700;display:inline-flex;align-items:center;gap:6px;padding:4px 0;white-space:nowrap}
+    .hub-home:hover{color:#93c5fd;text-decoration:none}
+    .hub-crumb{font-size:12px;color:#94a3b8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .hub-ad{box-sizing:border-box;width:100%;max-width:728px;margin:22px auto;padding:14px 12px;border:1px dashed rgba(100,116,139,.55);border-radius:12px;background:rgba(148,163,184,.10);color:#64748b;text-align:center;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:11.5px;line-height:1.5}
+    .hub-ad b{display:block;font-size:12px;font-weight:700;margin-bottom:2px}
+    .hub-ad-wrap{padding:0 16px}
+    .hub-upgrade{box-sizing:border-box;width:100%;max-width:780px;margin:16px auto 0;padding:13px 16px;border:1px solid rgba(100,116,139,.3);border-radius:12px;background:rgba(148,163,184,.08);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:12.5px;line-height:1.6;color:inherit}
+    .hub-upgrade b{font-weight:700}
+    .hub-upgrade a{font-weight:700;color:#2563eb;text-decoration:underline}
+    @media (prefers-color-scheme: dark){.hub-upgrade a{color:#93c5fd}.hub-ad{color:#94a3b8}}
+    html[data-theme="dark"] .hub-upgrade a{color:#93c5fd}
+    html[data-theme="dark"] .hub-ad{color:#94a3b8}
+    @media print{.hub-topbar,.hub-ad,.hub-upgrade,.hub-ad-wrap{display:none!important}}
+  </style>
 </head>
 
 <body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-blue-100 selection:text-blue-900">
+
+<!-- 공용 상단바: 무료 계산기 모음으로 돌아가기 -->
+<nav class="hub-topbar" aria-label="무료 계산기 모음">
+  <div class="hub-topbar-in">
+    <a class="hub-home" href="https://dkw-kr.github.io/">← 무료 계산기 모음</a>
+    <span class="hub-crumb">ISA vs 일반계좌 배당·절세 시뮬레이터</span>
+  </div>
+</nav>
+
+
 
   <!-- 상단 네비게이션 -->
   <header class="bg-white/95 backdrop-blur border-b border-slate-200 sticky top-0 z-30">
@@ -592,6 +622,27 @@
         </div>
       </div>
     </section>
+
+
+
+<!-- ============================================================
+  [광고 슬롯: 하단 배너]  data-ad-slot="footer-banner"
+  · Google AdSense: 승인 후 이 div 안에 아래 형식의 코드를 붙여넣으세요.
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  · Kakao AdFit: 매체 등록 후 아래 형식의 코드를 붙여넣으세요.
+      <ins class="kakao_ad_area" style="display:none;" data-ad-unit="DAN-XXXXXXXX" data-ad-width="320" data-ad-height="100"></ins>
+      <script async src="//t1.daumcdn.net/kas/static/ba.min.js"></script>
+  · 광고 코드를 넣기 전까지는 아래 점선 자리 표시를 그대로 두면 됩니다. (숨기려면 이 블록 전체를 삭제)
+============================================================ -->
+<div class="hub-ad" data-ad-slot="footer-banner" role="complementary" aria-label="광고 영역">
+  <b>광고 영역</b>
+  Google AdSense 또는 Kakao AdFit 코드를 여기에 붙여넣으세요.
+</div>
+
+<aside class="hub-upgrade">
+  <b>더 정밀한 실전 도구가 필요하다면</b> — 이 페이지는 무료 공개용 계산기입니다. 정밀 가이드·문서 패키지 등 유료 실전 도구는 크몽 스토어 ‘금취뽀’(<a href="https://kmong.com/@금취뽀" target="_blank" rel="noopener noreferrer">kmong.com/@금취뽀</a>)에서 확인할 수 있습니다. 은퇴·세금·4대보험·FIRE 계산기는 <a href="https://dkw-kr.github.io/">무료 계산기 모음</a>에서 한눈에 볼 수 있습니다.
+</aside>
 
   </main>
 
